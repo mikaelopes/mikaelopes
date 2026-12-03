@@ -5,7 +5,6 @@
 - 🧪 QA since 2020. For the last ~3 years I have been the QA engineer at a US SaaS company. I built its desktop app smoke suite from scratch in Playwright: **120 cases that save ~3 h of manual testing per weekly release**
 - 🔌 1 year in China testing firmware and software for smart energy meters, including debugging tools for their mesh network
 - 🤖 These days I'm working on **how to test AI features**: grounding, hallucinations, prompt injection and LLM-as-judge pipelines
-- 💼 **Open to part-time / contract QA work**, especially for teams shipping LLM features
 
 ---
 
