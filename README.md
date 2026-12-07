@@ -16,6 +16,7 @@
 | [**figma-vs-production**](https://github.com/mikaelopes/figma-vs-production) | Automated design QA: Playwright capture + tolerant visual diff that flags where the live page drifted from Figma |
 | [**parabank-automation**](https://github.com/mikaelopes/parabank-automation) | Playwright + TypeScript UI/API suite: page objects, API-driven setup, contract checks, AI-assisted test authoring, report on Pages |
 | [**sprout-patrol**](https://github.com/mikaelopes/sprout-patrol) | A mobile game I shipped with a real regression gate: golden saves, a privacy network check, a photosensitivity flash test and bot players for balancing |
+| [**puzzle-games**](https://github.com/mikaelopes/puzzle-games) · [play](https://mikaelopes.github.io/puzzle-games/) | 13 logic puzzles generated in the browser with unique solutions checked by solvers; Google sign-in with per-player progress sync on Firebase, tested against a fake Firebase in CI before every Pages deploy |
 | [**autolauncher**](https://github.com/mikaelopes/autolauncher) | Kotlin/Compose launcher for Android car head units, with a signed release pipeline in GitHub Actions |
 
 #### Toolbox
